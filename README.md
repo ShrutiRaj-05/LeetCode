@@ -108,6 +108,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -445,6 +446,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -601,6 +603,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
