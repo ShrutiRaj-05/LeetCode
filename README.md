@@ -102,6 +102,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1927-sum-game](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -270,6 +271,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2080-range-frequency-queries](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2080-range-frequency-queries/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -394,6 +396,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2043-simple-bank-system](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2080-range-frequency-queries](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2080-range-frequency-queries/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -621,6 +624,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/ShrutiRaj-05/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ShrutiRaj-05/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ShrutiRaj-05/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Enumeration
